@@ -46,6 +46,7 @@ public class test3 {
             }
         }
         return count;
+
     }
     public static Student[] createnewarr(Student[] arr){
         Student[] newarr=new Student[arr.length+1];
